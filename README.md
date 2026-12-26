@@ -7,10 +7,12 @@
     <p>
         <a href="https://github.com/NanoForge-dev/actions/releases"><img src="https://img.shields.io/github/v/release/NanoForge-dev/actions.svg?maxAge=3600" alt="Latest release" /></a>
 		<a href="https://github.com/NanoForge-dev/actions/actions/workflows/self-tests.yml"><img src="https://github.com/NanoForge-dev/actions/actions/workflows/self-tests.yml/badge.svg" alt="Tests status" /></a>
-        <a href="https://github.com/NanoForge-dev/actions/commits/main/utils/actions"><img src="https://img.shields.io/github/last-commit/NanoForge-dev/actions.svg?logo=github&logoColor=ffffff" alt="Last commit" /></a>
+        <a href="https://github.com/NanoForge-dev/actions/commits/main"><img src="https://img.shields.io/github/last-commit/NanoForge-dev/actions/main.svg?logo=github&logoColor=ffffff" alt="Last commit" /></a>
     	<a href="https://github.com/NanoForge-dev/actions/graphs/contributors"><img src="https://img.shields.io/github/contributors/NanoForge-dev/actions.svg?maxAge=3600&logo=github&logoColor=fff&color=00c7be" alt="Contributors" /></a>
     </p>
 </div>
+
+# NanoForge Actions
 
 ## About
 
