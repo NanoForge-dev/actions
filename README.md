@@ -437,3 +437,9 @@ If you don't understand something in the documentation, you are experiencing pro
 [source]: https://github.com/NanoForge-dev/actions/tree/main/packages/actions
 [contributing]: https://github.com/NanoForge-dev/actions/blob/main/.github/CONTRIBUTING.md
 [discordjs-source]: https://github.com/discordjs/discord.js
+
+## Quick reference
+
+- Caller workflows live in `templates/workflows` and can be copied into a consuming repository.
+- Repository specific release settings belong in `.github/nanoforge.json`.
+- Pin reusable workflows and actions to a release tag, such as `@v3`, so upgrades stay deliberate.
